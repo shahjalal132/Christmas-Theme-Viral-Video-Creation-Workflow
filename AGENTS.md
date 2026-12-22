@@ -5,8 +5,8 @@ This repository is a **prompt package**: **Christmas Theme Viral Video Creation 
 ## What to do
 1. Read `SYSTEM_PROMPT.md` (everything below the line is the full instructions) and follow it exactly, starting at **Section 1 (Intake)**. Its instructions end with the END OF SYSTEM PROMPT marker.
 2. Do all production work in https://app.videoexpress.ai/ with your **browser tool**.
-3. You may read the Markdown instructions, examples and production checkpoints in this repository or supplied by the user. Useful: `examples/` (the tested production).
-4. Post a checkpoint after the characters, at least every five shots and after the last shot (SYSTEM_PROMPT.md Section 2d).
+3. You may read the Markdown instructions, examples and production checkpoints in this repository or supplied by the user. Useful: `examples/` (the tested production) and `skills/christmas-mini-dramas-workflow/references/` (app click map, character and prompt guide, shots and trim guide).
+4. Post a checkpoint after the characters, at least every five shots and after the last shot (SYSTEM_PROMPT.md Section 2c).
 
 ## What NOT to do
 - Do not run any commands, scripts, tests, installs, linters, Python, Node or shell. Do not call backend services or generate locally.

@@ -1,5 +1,11 @@
 # Changelog
 
+## v4.0.0-rc2 (2026-12-22): VOX Style layout
+
+- `SYSTEM_PROMPT.md` reorganised into the VOX Style workflow's sections: 0 rules (16, with consent and family-friendly rules folded in), 1 intake as six questions asked together with defaults, 2 plan (2a story and shot list with premises, 2b cast and the four fixed texts, 2c record, ledger, checkpoint, resume and production card), 3 the look (style row, theme kit, image prompt order, content guards, settings), 4 characters made once and reused, 5 shot lengths and trim plan, 6 one dialog shot by shot (per-shot steps, clip check, video prompt form, worked example), 7 assemble, trim and export, 8 delivery, 9 symptom table. Shorter (65 KB, was 80 KB) with the same rules and templates.
+- Added the VOX package files: `docs/community-entry.md`, `docs/troubleshooting.md`, `examples/README.md`, `GITHUB_UPLOAD.md`, and `skills/christmas-mini-dramas-workflow/` with `SKILL.md` and three references (UI map, characters and prompts, shots and trim).
+- Clip playback is allowed only to find each line's start and end and to check for burned-in captions; the rest of the run uses status, details and thumbnails.
+
 ## v4.0.0-rc1 (2026-12-22): VideoExpress 4.0
 
 Rebuilt from the community Christmas Mini Dramas workflow (v2.1.0) for VideoExpress 4.0, and tested once end to end ("The Shop-Bought Turkey", 30 s, 10 shots, 3D cartoon) on a pre-release VideoExpress 4.0.
